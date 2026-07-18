@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_frequency,avg_monetary_total,avg_clv,total_clv,pct_of_customers,pct_of_total_clv
+At-Risk,1375,121.33,3.87,61337.62,151155.88,207839331.97,58.7,39.6
+Loyal / Regular,316,47.47,15.99,347518.32,566302.13,178951472.94,13.5,34.1
+High-Value,67,12.24,52.09,998141.82,1525017.14,102176148.13,2.9,19.5
+Dormant,583,481.91,1.59,29943.16,61289.95,35732040.54,24.9,6.8
